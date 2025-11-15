@@ -27,9 +27,9 @@ Explore os módulos:
 ## 🏆 Missões & Desafios
 Complete desafios, ganhe badges e suba de nível!
 
-- 🎮 [Missão 01 – Seus Primeiros Algoritmos](./Missao-01)
-- 📊 [Missão 02 – Operadores & Decisões](./Missao-02)
-- 🔁 [Missão 03 – Dominando Loops](./Missao-03)
+- 🎮 [Missão 01 – Seus Primeiros Algoritmos](./missao-01)
+- 📊 [Missão 02 – Operadores & Decisões](./missao-02)
+- 🔁 [Missão 03 – Dominando Loops](./missao-03)
 
 ---
 
@@ -41,7 +41,7 @@ Mostre suas conquistas!
 - 🥇 Badge Mestre da Lógica  
 - 🧙‍♂️ Badge Mago dos Algoritmos  
 
-Veja todas as badges → [Sistema de Badges](./Badges)
+Veja todas as badges → [Sistema de Badges](./badges)
 
 ---
 
