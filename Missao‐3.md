@@ -1,5 +1,3 @@
-# Missão 3
-
 Chegou a hora de exercitarmos o que aprendemos até aqui, a missão 3!
 
 > Vamos revisar brevemente os comandos de entrada e saída de dados e paratir pra cima dos exercícios.
