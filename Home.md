@@ -1,4 +1,4 @@
-# 🎓 Escola VR – Wiki Oficial  
+# 🎓 CAMPL e Escola VR – Wiki Oficial  
 Bem-vindo(a) à **Wiki da Escola VR**!  
 Aqui você encontra conteúdo organizado, lúdico e interativo para aprender lógica de programação e fundamentos essenciais para sua jornada como programador.
 
