@@ -27,10 +27,10 @@ Explore os módulos:
 ## 🏆 Missões & Desafios
 Complete desafios, ganhe badges e suba de nível!
 
-- 🧠[Missão 01 – A Lógica](./Missao-01)
+- 🧠 [Missão 01 – A Lógica](./Missao-01)
 - ➡️ [Missão 02 – Algoritmos Não-Computacionais](./Missao-02)
-- 🎮 [Missão 03 – Seus Primeiros Algoritmos](./Missao-03)
-- 📊 [Missão 04 – Operadores & Decisões](./Missao-04)
+- 🎮 [Missão 03 – Seus Primeiros Algoritmos - Operadores e Expressoes](./Missao-03)
+- 📊 [Missão 04 – Decisões e Estruturas de Controle](./Missao-04)
 - 🔁 [Missão 05 – Dominando Loops](./Missao-05)
 
 ---
