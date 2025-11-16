@@ -16,7 +16,7 @@ Explore os módulos:
 
 1. 🧭 [Aula 01 – Introdução à Programação](./aula-01)
 2. 🪧 [Aula 02 – Algoritmos](./aula-02)
-3. 🔤 [Aula 03 – Tipos de Dados, Variáveis & Expressões](./aula-03)
+3. 🔤 [Aula 03 – Tipos de Dados, Variáveis & Expressões](Aulas/aula-03)
 4. 🔁 [Aula 04 – Estruturas de Controle](./aula-04)
 5. 📦 [Aula 05 – Vetores](./aula-05)
 6. 📦 [Aula 06 – Matrizes](./aula-06)
