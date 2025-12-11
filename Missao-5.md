@@ -3,7 +3,7 @@
 O objetivo destes exercícios é assimilar as características de cada uma das estruturas de repetição discutidas em sala de aula:
 * PARA-FACA: Estrutura de repetição incondicional, também conhecida como estrutura de repetição contada;
 * ENQUANTO-FACA: Estrutura de repetição condicional, instruções são executadas dentro de um bloco de controle enquando uma condição (expressão lógica) é dada como verdadeira, as instruções são executada mediante validação prévia.
-* REPITA-ATEF: Estrutura de repetição condicional, instruções são executadas dentro de um bloco de controle enquando uma condição (expressão lógica) é dada como falsa, as instruções são executadas e após a validação é feita; ao menos uma instrução é executada independente de validação.
+* REPITA-ATE: Estrutura de repetição condicional, instruções são executadas dentro de um bloco de controle enquando uma condição (expressão lógica) é dada como falsa, as instruções são executadas e após a validação é feita; ao menos uma instrução é executada independente de validação.
 
 > Observação, os algoritmos de correção ainda não foram disponibilizados.
 
