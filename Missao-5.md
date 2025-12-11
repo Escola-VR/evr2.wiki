@@ -1,6 +1,4 @@
-# Missão 5
-
-## Exercícios Estruturas de Repetição.
+# Exercícios Estruturas de Repetição.
 
 O objetivo destes exercícios é assimilar as características de cada uma das estruturas de repetição discutidas em sala de aula:
 * PARA-FACA: Estrutura de repetição incondicional, também conhecida como estrutura de repetição contada;
