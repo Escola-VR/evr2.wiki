@@ -32,6 +32,7 @@ Complete desafios, ganhe badges e suba de nível!
 - 🎮 [Missão 03 – Seus Primeiros Algoritmos - Operadores e Expressoes](./Missao-3)
 - 📊 [Missão 04 – Decisões e Estruturas de Controle](./Missao-4)
 - 🔁 [Missão 05 – Dominando Loops](./Missao-5)
+- ⛰️ [Missão 06 – Vetores e Subalgoritmos](./Missao-6)
 
 ---
 
@@ -67,4 +68,4 @@ Se quiser ajudar, veja:
 
 ---
 
-### 📌 Vamos aprender de um jeito divertido, visual e prático!  
+### 📌 Vamos aprender de um jeito visual e prático!  
