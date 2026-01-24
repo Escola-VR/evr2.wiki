@@ -1,5 +1,3 @@
-# Missão 6
-
 A missão 6 incluirá exercícios dos últimos conteúdos trabalhados em sala de aula sendo eles, vertores com 1 e 2 dimensões e subalgoritmos (Funções e Procedimentos).
 
 Esta missão é mais extensa mas sua execução será fundamental para assimilação das estruturas fundamentais da Lógica de Programação.
