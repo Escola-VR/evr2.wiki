@@ -1,4 +1,4 @@
-# Aula 2 - Algoritmos
+# Algoritmos
 
 Nesta aula discutimos os conceitos e definições academicas sobre algoritmos, também discutimos sobre a nossa própria definição sobre algoritmos.
 
