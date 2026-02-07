@@ -1,4 +1,4 @@
-# Aula 1 - Introdução à Programação de Computadores
+# Introdução à Programação de Computadores
 
 A primeira foi baseada na interação com os participantes do projeto, vocês realizaram desafios de lógica e participaram de dinamicas colaborativas.
 
