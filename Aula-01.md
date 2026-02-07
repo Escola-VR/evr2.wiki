@@ -8,4 +8,4 @@ Segue anexo a apresentação de slides de base para a primeira aula.
 
 [Download Aula 1](https://github.com/Escola-VR/evr2/blob/main/aulas/EVR2%20-%20Aula%2001.pdf)
 
-(Livro Algortimos)[https://github.com/Escola-VR/evr2/blob/main/aulas/algoritmos-manzano.pdf]
+[Livro Algortimos](https://github.com/Escola-VR/evr2/blob/main/aulas/algoritmos-manzano.pdf)
