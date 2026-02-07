@@ -6,4 +6,4 @@ O conteúdo foi discutido gradualmente com base nas iterações com os participa
 
 Segue anexo a apresentação de slides de base para a primeira aula.
 
-[Download Aula 1](aulas/images/header.png)
+[Download Aula 1](https://github.com/Escola-VR/evr2/blob/main/aulas/EVR2%20-%20Aula%2001.pdf)
